@@ -14,9 +14,9 @@ const PROJECT_DATA = [
     id: 2,
     title: "Nota",
     year: "2026",
-    tech: "Next.js · Spring Boot · DynamoDB · Docker",
+    tech: "Electron · Next.js · Spring Boot · DynamoDB · Docker",
     short: "A minimalist note-taking app.",
-    long: "Nota decouples a React/Electron frontend from a Spring Boot backend in a strict three-layer architecture, with CRUD handled against AWS DynamoDB using UUID generation and timestamp indexing for sub-100ms retrieval. The goal was native-feeling desktop performance with web flexibility.",
+    long: "Nota decouples a React/Electron frontend from a Spring Boot backend in a strict three-layer architecture, with CRUD handled against AWS DynamoDB through AWS SDK v2, using UUID generation and timestamp indexing for ~2ms p50 retrieval in local benchmarks. The goal was native-feeling desktop performance with web flexibility.",
   },
   {
     id: 3,

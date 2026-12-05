@@ -1,11 +1,12 @@
 const ROLES = [
   {
-    period: "May 2026 — Now",
+    period: "May 2026 — Aug 2026",
     title: "Software Engineer Intern",
     org: "TheZealot",
     points: [
-      "Building AI agents that autonomously produce social media content",
-      "Working across the stack with Next.js, Python, and Firebase",
+      "Built a LangGraph agent that turns interview transcripts into branded social carousels via multimodal review, cutting production from 2–5 hours to 3–4 minutes; shipped to clients such as Marquette University Athletics",
+      "Made unattended slide rendering more reliable with text-overflow and mid-word-wrap checks, per-slide failure isolation, and bounded Cloud Tasks retries; fixed duplicate job dispatch",
+      "Made cover-image edits immediate by compositing cached headline overlays during the request instead of queuing re-render jobs",
     ],
   },
   {
@@ -13,17 +14,18 @@ const ROLES = [
     title: "System Software Engineer, Capstone",
     org: "Intel",
     points: [
-      "Optimizing RSA, SHA-256, and AES throughput on Intel QAT hardware accelerators with JNI bindings between a Java JCE provider and the QAT C API",
-      "Benchmarked QAT-offloaded vs. software RSA with JMH across 70+ configurations, measuring up to 1.7x throughput gains",
+      "Replaced a thread-local QAT instance-selection bug that pinned every thread to one instance with an atomic round-robin counter, raising RSA-2048 throughput from 19.9K to 158K ops/s at 64 threads",
+      "Benchmarked QAT vs. software (SunJCE) with JMH: RSA private-key operations ran ~2.4x faster on QAT, while SHA-256/AES were faster in software at TLS-sized payloads due to per-call offload costs",
+      "Added a size-matched session-memory cache in the JNI layer to cut pinned-memory contention in AES re-keying, raising 16-thread CBC re-key throughput from 250K to 605K ops/s",
     ],
   },
   {
     period: "Aug 2025 — Now",
-    title: "Computer Science Teaching Assistant",
+    title: "Head Teaching Assistant",
     org: "Lehigh University",
     points: [
-      "TA for Software Engineering (CSE 216), Computer Architecture (CSE 202), and Web Development (CSE 264)",
-      "Mentor 50+ students and hold 15+ office hours weekly for one-on-one support",
+      "Hold weekly office hours for 50+ students in full-stack software engineering, helping debug apps and advising on database design, REST APIs, and deployment; also grade for two additional courses",
+      "Lead four graders returning ~50 submissions weekly across 12 teams; develop rubrics and contribute to curriculum improvements",
     ],
   },
   {
@@ -31,8 +33,8 @@ const ROLES = [
     title: "DevOps Engineer Intern",
     org: "BVA Bear's IT Solutions",
     points: [
-      "Automated hiring and onboarding workflows to improve efficiency",
-      "Built an internal web app for hiring and onboarding",
+      "Automated hiring with Microsoft Graph API and Power Automate, cutting time-to-hire from 2–3 weeks to 3–7 days",
+      "Built an internal HR web UI with Power BI analytics, centralizing tracking for 50+ applicants monthly",
     ],
   },
   {
@@ -45,21 +47,21 @@ const ROLES = [
     ],
   },
   {
-    period: "May 2025 — Jan 2026",
+    period: "Apr 2025 — Jan 2026",
     title: "Vice President",
     org: "Lehigh ACM Club",
     points: [
-      "Planned 5+ technical workshops and talks on AI, security, and web; grew membership 25%+",
+      "Organized 5+ workshops on AI, security, and web development during a tenure with 25% membership growth",
       "Partnered with faculty and student groups to design events",
     ],
   },
   {
-    period: "Aug 2024 — Aug 2025",
-    title: "Research Assistant, Computer Vision",
+    period: "Aug 2024 — Sep 2025",
+    title: "Computer Vision Researcher",
     org: "Lehigh Bina Lab",
     points: [
-      "Annotated 30,000+ frames of UAV hurricane footage for post-disaster recovery work",
-      "Applied semantic segmentation models (Detectron2, DVIS++, TMaNNet) to damage assessment",
+      "Evaluated TMaNNet video segmentation on the HurricaneVidNet UAV damage benchmark and annotated 100K+ damage instances in V7Darwin",
+      "Co-authored the NSF/NOAA-affiliated CERCat 2024 poster",
     ],
   },
 ];
