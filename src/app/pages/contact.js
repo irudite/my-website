@@ -1,5 +1,5 @@
 const LINKS = [
-  { label: "Email", value: "kerricktruong@gmail.com", href: "mailto:kerricktruong@gmail.com" },
+  { label: "Email", value: "kerrick@kerricktruong.com", href: "mailto:kerrick@kerricktruong.com" },
   { label: "GitHub", value: "github.com/irudite", href: "https://github.com/irudite" },
   { label: "LinkedIn", value: "linkedin.com/in/kerrick-truong", href: "https://www.linkedin.com/in/kerrick-truong/" },
 ];
