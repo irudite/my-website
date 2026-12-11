@@ -7,11 +7,13 @@ import ShaderBackground from "./components/ShaderBackground.js";
 import Projects from "./pages/projects.js";
 import Experience from "./pages/experience.js";
 import Contact from "./pages/contact.js";
+import Books from "./pages/books.js";
 
 const MENU = [
   { id: "home", label: "Home" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
+  { id: "books", label: "Books" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -129,6 +131,12 @@ const Home = () => {
                       <div className="screen-body">
                         <h2 className="screen-heading">Experience</h2>
                         <Experience />
+                      </div>
+                    )}
+                    {view === "books" && (
+                      <div className="screen-body">
+                        <h2 className="screen-heading">Books</h2>
+                        <Books />
                       </div>
                     )}
                     {view === "contact" && (
