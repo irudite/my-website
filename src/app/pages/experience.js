@@ -1,20 +1,21 @@
 const ROLES = [
   {
-    period: "Jan 2026 — Now",
-    title: "System Software Engineer, Capstone",
-    org: "Intel",
-    points: [
-      "Improving the performance of Intel QAT hardware-accelerated cryptography for Java applications",
-      "Benchmarking hardware offload against software crypto and tuning the JNI layer for multithreaded workloads",
-    ],
-  },
-  {
     period: "Aug 2025 — Now",
     title: "Head Teaching Assistant",
     org: "Lehigh University",
     points: [
-      "Hold office hours for a full-stack software engineering course, helping students debug apps and design databases and APIs",
-      "Lead the grading team and help develop rubrics and course materials",
+      "Hold weekly office hours for 50+ students in a full-stack software engineering course, debugging apps and advising on databases, REST APIs, and deployment",
+      "Lead four graders across 12 teams and write the rubrics, cutting weekly grading time by 2–4 hours",
+    ],
+  },
+  {
+    period: "Jan 2026 — Dec 2026",
+    title: "System Software Engineer, Capstone",
+    org: "Intel",
+    points: [
+      "Contributed to QatJCE, which offloads TLS cryptography to Intel QAT hardware, raising a Java server's new connections per second 4.5x with no app changes",
+      "Fixed a bug that sent every thread to one of eight QAT devices, raising RSA-2048 decryption from 19.9K to 158K ops/s",
+      "Fixed failing TLS 1.0–1.2 connections caused by block cipher encryption returning no output, with tests against SunJCE",
     ],
   },
   {
@@ -22,8 +23,8 @@ const ROLES = [
     title: "Software Engineer Intern",
     org: "TheZealot",
     points: [
-      "Built an AI agent that turns interview transcripts into branded social media carousels for clients",
-      "Made the slide rendering pipeline more reliable and sped up image editing",
+      "Built a LangGraph agent that turns interview transcripts into branded social carousels, cutting production from hours to minutes",
+      "Hardened unattended slide generation and made cover-image edits instant",
     ],
   },
   {
@@ -31,8 +32,8 @@ const ROLES = [
     title: "Vice President",
     org: "Lehigh ACM Club",
     points: [
-      "Organized workshops on AI, security, and web development",
-      "Partnered with faculty and student groups to plan events",
+      "Organized 5+ technical workshops while membership grew 25%",
+      "Co-hosted an intercollegiate hackathon for 75+ participants with the Lehigh Cybersecurity Club",
     ],
   },
   {
@@ -46,11 +47,11 @@ const ROLES = [
   },
   {
     period: "Aug 2025 — Dec 2025",
-    title: "DevOps Engineer Intern",
+    title: "DevOps Engineering Intern",
     org: "BVA Bear's IT Solutions",
     points: [
-      "Automated the hiring process with Microsoft Graph API and Power Automate",
-      "Built an internal HR web app with Power BI analytics",
+      "Automated applicant intake with Microsoft Graph API and Power Automate, cutting time-to-hire from weeks to days",
+      "Built a Power BI dashboard and web interface for selecting candidates",
     ],
   },
   {
@@ -58,8 +59,8 @@ const ROLES = [
     title: "Computer Vision Researcher",
     org: "Lehigh Bina Lab",
     points: [
-      "Evaluated video segmentation models for detecting hurricane damage in drone footage",
-      "Annotated training data and co-authored a research poster",
+      "Evaluated video segmentation models for assessing hurricane damage in drone footage",
+      "Annotated data for a 100K+ instance dataset and co-authored the CERCat 2024 poster",
     ],
   },
 ];
