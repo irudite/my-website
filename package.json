@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "next build && wrangler deploy"
+    "deploy": "next build && wrangler deploy",
+    "test": "vitest run"
   },
   "dependencies": {
     "@paper-design/shaders-react": "^0.0.76",
@@ -27,6 +28,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.5.0",
     "tailwindcss": "^4",
+    "vitest": "^5.1.2",
     "wrangler": "^4.171.0"
   }
 }
